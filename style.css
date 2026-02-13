@@ -24,13 +24,23 @@ body{
 }
 h1{
     font-family: Tribal;
+    background-color:aliceblue;
 }
 h2{
     font-family: Techno;
+    background-color:aliceblue;
+
 }
 li{
     font-family: Nasa;
+    background-color:aliceblue;
+}
+p{
+    font-family: Nasa;
+    background-color:aliceblue;
+
 }
 #poem{
     font-family: Nasa;
+    background-color: white;
 }
