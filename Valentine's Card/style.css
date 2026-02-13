@@ -1,0 +1,36 @@
+@font-face{
+    font-family: Tribal;
+    src: url(assets/vtctribal.ttf);
+
+}
+@font-face{
+    font-family: Techno;
+    src: url(assets/NEWBRILL.TTF);
+}
+@font-face{
+    font-family: Nasa;
+    src: url(assets/NASAL.TTF);
+}
+body, html{
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url(assets/valbg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+h1{
+    font-family: Tribal;
+}
+h2{
+    font-family: Techno;
+}
+li{
+    font-family: Nasa;
+}
+#poem{
+    font-family: Nasa;
+}
